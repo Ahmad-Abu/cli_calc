@@ -9,6 +9,13 @@ def main():
         user_input = input(">>>")
         if user_input == "exit":
             break
-        a, op, b = parse(user_input)
-        result = calculate(a, op, b)
-        print(result)
+        if user_input == "":
+            continue
+        try:
+            a, op, b = parse(user_input)
+            result = calculate(a, op, b)
+            print(result)
+        except ValueError as e:
+            print("Value Error")
+        except ZeroDivisionError as e:
+            print("Zero error")
