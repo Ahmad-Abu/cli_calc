@@ -1,4 +1,4 @@
-# import calc
+from calc import cli
 
 
 
