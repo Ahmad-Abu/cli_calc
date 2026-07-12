@@ -2,6 +2,6 @@ import re
 
 
 def parse(expr: str) -> tuple[float, str, float]:
-    pattern = r"\s*(-?\d+\.?\*)\s*([+\-*/])\s*(-?\d+\.?\*)\s*"
+    pattern = r"\s*(-?\d+\.?\d*)\s*([+\-*/])\s*(-?\d+\.?\d*)\s*"
     match = re.match(pattern, expr)
-    return float(match.group(1)), match.group(2), float(match.group(3))
+    return tuple[match.group(1), match.group(2), match.group(3)]

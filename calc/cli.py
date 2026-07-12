@@ -6,7 +6,7 @@ from calc.operations import calculate
 
 def main():
     while True:
-        user_input = input(">>>")
+        user_input = input(">>> ")
         if user_input == "exit":
             break
         if user_input == "":
@@ -16,6 +16,6 @@ def main():
             result = calculate(a, op, b)
             print(result)
         except ValueError as e:
-            print("Value Error")
+            print("Value Error", e)
         except ZeroDivisionError as e:
-            print("Zero error")
+            print("Zero error", e)
