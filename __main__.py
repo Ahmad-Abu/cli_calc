@@ -1,12 +1,5 @@
-from calc import cli
+from calc.cli import main
 
 
-
-
-
-def main():
-    cli.main()
-
-
-
-main() 
+if __name__ == "__main__":
+    main()
